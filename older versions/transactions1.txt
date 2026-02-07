@@ -1,0 +1,33 @@
+
+Data 1: Genesis Block - 0
+Hash 1: 39331a6a2ea1cf31a5014b2a7c9e8dfad82df0b0666e81ce04cf8173cc5aed3e
+
+Data 2: Hotel sends Oscar 7.5 PearlCoin - India sends Yankee 35.8 PearlCoin - 39331a6a2ea1cf31a5014b2a7c9e8dfad82df0b0666e81ce04cf8173cc5aed3e
+Hash 2: 32100bc2dc7da8a3fd63a78b2ff3aa246db1588fbeb06e5fad33c06f36110ee6
+
+Data 3: India sends Hotel 4.2 PearlCoin - Romeo sends Sierra 3.9 PearlCoin - 32100bc2dc7da8a3fd63a78b2ff3aa246db1588fbeb06e5fad33c06f36110ee6
+Hash 3: a629132d70a66546b6b300032cd7ee4826e9b871476f3a3bcfd2edd106970e38
+
+Data 4: Zulu sends Delta 69.5 PearlCoin - Zulu sends Oscar 8.3 PearlCoin - a629132d70a66546b6b300032cd7ee4826e9b871476f3a3bcfd2edd106970e38
+Hash 4: ae380490cdda4d4ce2d2bfccbfda8a0decbf03d1d46bdefb70ccd1095d436875
+
+Data 5: Golf sends Victor 1.5 PearlCoin - Whiskey sends Mike 4.6 PearlCoin - ae380490cdda4d4ce2d2bfccbfda8a0decbf03d1d46bdefb70ccd1095d436875
+Hash 5: 191e54371c314293b896fe05e39dbb939de912cfb6a5c7079e36ec0bd462e534
+
+Data 6: Papa sends Bravo 3.2 PearlCoin - Charlie sends Zulu 6.6 PearlCoin - 191e54371c314293b896fe05e39dbb939de912cfb6a5c7079e36ec0bd462e534
+Hash 6: 608ebe5de6abdc1fb2fddf1db2c193982559233d9de9ca64b548b93d97cee543
+
+Data 7: X-ray sends Uniform 4.4 PearlCoin - Kilo sends Bravo 23.6 PearlCoin - 608ebe5de6abdc1fb2fddf1db2c193982559233d9de9ca64b548b93d97cee543
+Hash 7: c876cdfb6da7575d77ed1bcbf622d4a6e0b4eb8194922072a5fd6166fe50e0b7
+
+Data 8: Tango sends Quebec 2.5 PearlCoin - Yankee sends Lima 1.5 PearlCoin - c876cdfb6da7575d77ed1bcbf622d4a6e0b4eb8194922072a5fd6166fe50e0b7
+Hash 8: c5a01fb6798470c889cc5f30581cdbf247ad54ce6bbd645ab1b2356d6ca1c6c8
+
+Data 9: Hotel sends Oscar 12.0 PearlCoin - Tango sends X-ray 3.0 PearlCoin - c5a01fb6798470c889cc5f30581cdbf247ad54ce6bbd645ab1b2356d6ca1c6c8
+Hash 9: dd4a2ff8989ddfab903b02a5b4318d1550d09dd4501bda3708fd31cc9138c1a7
+
+Data 10: Sierra sends Delta 5.0 PearlCoin - Oscar sends Lima 16.0 PearlCoin - dd4a2ff8989ddfab903b02a5b4318d1550d09dd4501bda3708fd31cc9138c1a7
+Hash 10: 4ff9c22f6fa75e404979e14474854dd4297348ba5672c89998b999b22dd932f9
+
+Data 11: Sierra sends Romeo 7.5 PearlCoin - Victor sends Romeo 7.1 PearlCoin - 4ff9c22f6fa75e404979e14474854dd4297348ba5672c89998b999b22dd932f9
+Hash 11: 632ae67f3f1f2b9a4d2f674736ba7861e89bf9706ce737d2ff044de9d482db12
